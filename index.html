@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Çakır mobilya: Türk markalı mutfak dolapları, iç ve dış kapılar, banyo dolapları, montaj ve ölçüye özel teklif hizmeti."
+    />
+    <title>Çakır mobilya | Mutfak, Kapı ve Banyo Dolapları</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="evkap-products.js" defer></script>
+    <script src="biani-products.js" defer></script>
+    <script src="emek-products.js" defer></script>
+    <script src="biani-bathroom-products.js" defer></script>
+    <script src="pierre-cardin-bathroom-products.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Çakır mobilya ana sayfa">
+        <span class="brand-mark">ÇM</span>
+        <span>
+          <strong>Çakır mobilya</strong>
+          <small>Türk markalarıyla ev çözümleri</small>
+        </span>
+      </a>
+
+      <button class="icon-button nav-toggle" type="button" aria-label="Menü aç" data-menu-toggle>
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="main-nav" data-nav>
+        <a href="#urunler">Ürünler</a>
+        <a href="#markalar">Markalar</a>
+        <a href="#montaj">Montaj</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-media" aria-hidden="true">
+          <video autoplay muted loop playsinline preload="auto">
+            <source src="https://videos.pexels.com/video-files/4824593/4824593-hd_1920_1080_30fps.mp4" type="video/mp4" />
+            <source src="media/hero-kitchen-cabinets.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Canlı showroom deneyimi</p>
+          <h1>Çakır mobilya</h1>
+          <p class="hero-copy">
+            Mutfak dolapları, iç ve dış kapılar, banyo dolapları için gerçek ürün görselleriyle
+            hazırlanmış modern katalog. Bölümleri gezin, modeli büyütün, teklif alın.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#urunler">
+              <i data-lucide="shopping-bag"></i>
+              Koleksiyonu incele
+            </a>
+            <a class="secondary-action" href="#iletisim">
+              <i data-lucide="ruler"></i>
+              Proje teklifi al
+            </a>
+          </div>
+        </div>
+        <div class="hero-summary" aria-label="Hizmet özeti">
+          <span><strong>1300+</strong> seçili ürün</span>
+          <span><strong>8+</strong> marka serisi</span>
+          <span><strong>7 gün</strong> proje akışı</span>
+        </div>
+      </section>
+
+      <section class="service-strip" aria-label="Çakır mobilya hizmetleri">
+        <div>
+          <i data-lucide="badge-check"></i>
+          <span>Türk markalı malzeme seçenekleri</span>
+        </div>
+        <div>
+          <i data-lucide="pen-tool"></i>
+          <span>Ölçüye özel tasarım ve proje</span>
+        </div>
+        <div>
+          <i data-lucide="wrench"></i>
+          <span>Profesyonel montaj talimatları</span>
+        </div>
+        <div>
+          <i data-lucide="truck"></i>
+          <span>Sevkiyat ve yerinde kurulum</span>
+        </div>
+      </section>
+
+      <section class="section-block" id="urunler">
+        <div class="section-heading">
+          <p class="eyebrow">Ürün vitrini</p>
+          <h2>Marka, seri ve model bazlı düzenli showroom</h2>
+          <p>
+            EVKAP ve Biani iç kapıları, Emek Çelik Kapı dış kapıları, Biani ve Pierre
+            Cardin banyo dolapları ayrı bölümlerde listelenir. Her şirketin kendi alt
+            serileri içinde modelleri görebilir, ölçüye özel teklif alabilirsiniz.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <i data-lucide="search"></i>
+            <input id="searchInput" type="search" placeholder="Model, marka veya malzeme ara" />
+          </div>
+        </div>
+
+        <div class="catalog-path" id="catalogPath"></div>
+        <div class="category-grid" id="categoryGrid" aria-live="polite"></div>
+        <p class="catalog-count" id="catalogCount"></p>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="brand-band" id="markalar">
+        <div class="section-heading light">
+          <p class="eyebrow">Türk markaları ve malzemeler</p>
+          <h2>Lake, MDF-Lam, membran, PVC ve kompozit kaplama seçenekleri</h2>
+          <p>
+            Katalog, Türk üretimi mobilya ve kapı malzemeleriyle hazırlandı. Gerçek stok
+            markaları, bayi listenize göre kolayca değiştirilebilir.
+          </p>
+        </div>
+        <div class="brand-grid">
+          <span>Lake mutfak</span>
+          <span>MDF-Lam gövde</span>
+          <span>Membran kapak</span>
+          <span>Soft-close menteşe</span>
+          <span>Panel iç kapı</span>
+          <span>Çelik dış kapı</span>
+          <span>Askılı banyo dolabı</span>
+          <span>Seramik lavabo</span>
+        </div>
+      </section>
+
+      <section class="section-block split-section" id="montaj">
+        <div class="section-heading">
+          <p class="eyebrow">Montaj sistemi</p>
+          <h2>Her ürün için net kurulum talimatları</h2>
+          <p>
+            Sipariş öncesi ölçü, duvar/kasa kontrolü, elektrik ve tesisat uygunluğu incelenir.
+            Ürün kartındaki "Montaj talimatı" butonu, seçilen modele göre adımları gösterir.
+          </p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>01</span>
+            <div>
+              <h3>Ölçü ve keşif</h3>
+              <p>Mekan ölçüleri, duvar terazisi, tesisat ve kapı boşlukları kontrol edilir.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>02</span>
+            <div>
+              <h3>Üretim ve hazırlık</h3>
+              <p>Kapak, gövde, ray, menteşe, kulp ve aksesuar listesi proje üzerinden hazırlanır.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>03</span>
+            <div>
+              <h3>Yerinde kurulum</h3>
+              <p>Dolaplar terazilenir, kapılar ayarlanır, silikon ve son temizlik yapılır.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="iletisim">
+        <div class="contact-copy">
+          <p class="eyebrow">Teklif isteyin</p>
+          <h2>Eviniz için ölçüye göre fiyat hazırlayalım</h2>
+          <p>
+            Formu doldurun, hangi ürün grubuyla ilgilendiğinizi seçin. Proje, marka ve montaj
+            bilgisi için size Türkçe teklif metni hazırlanır.
+          </p>
+          <div class="contact-links">
+            <a href="tel:+905550000000"><i data-lucide="phone"></i> +90 555 000 00 00</a>
+            <a href="mailto:info@cakirmobilya.com"><i data-lucide="mail"></i> info@cakirmobilya.com</a>
+            <a href="https://wa.me/905550000000" target="_blank" rel="noreferrer">
+              <i data-lucide="message-circle"></i>
+              WhatsApp teklif
+            </a>
+          </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <label>
+            Ad soyad
+            <input name="name" type="text" placeholder="Örnek: Mehmet Çakır" required />
+          </label>
+          <label>
+            Telefon
+            <input name="phone" type="tel" placeholder="+90 555 000 00 00" required />
+          </label>
+          <label>
+            İlgilendiğiniz ürün
+            <select name="category" required>
+              <option value="">Seçiniz</option>
+              <option>Mutfak dolabı</option>
+              <option>İç kapı</option>
+              <option>Dış kapı</option>
+              <option>Banyo dolabı</option>
+              <option>Tüm ev projesi</option>
+            </select>
+          </label>
+          <label>
+            Notunuz
+            <textarea name="note" rows="4" placeholder="Ölçü, renk, model veya montaj adresi"></textarea>
+          </label>
+          <button class="primary-action form-submit" type="submit">
+            <i data-lucide="send"></i>
+            Teklif talebi gönder
+          </button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>Çakır mobilya</strong>
+      <span>Türkçe katalog sitesi | Mutfak dolabı, kapı, banyo dolabı ve montaj hizmeti</span>
+    </footer>
+
+    <dialog class="product-dialog" id="productDialog" aria-label="Ürün detayları">
+      <button class="icon-button close-dialog" type="button" aria-label="Kapat" data-close-dialog>
+        <i data-lucide="x"></i>
+      </button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <dialog class="image-dialog" id="imageDialog" aria-label="Ürün görseli">
+      <button class="icon-button close-dialog" type="button" aria-label="Kapat" data-close-image-dialog>
+        <i data-lucide="x"></i>
+      </button>
+      <figure class="image-dialog-content">
+        <img id="imageDialogImg" src="" alt="" />
+        <figcaption id="imageDialogCaption"></figcaption>
+      </figure>
+    </dialog>
+  </body>
+</html>
